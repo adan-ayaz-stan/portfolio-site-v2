@@ -9,21 +9,21 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@vueuse/motion": "^2.0.0-beta.12",
-    "motion": "^10.15.5",
-    "p5": "^1.6.0",
-    "pinia": "^2.0.35",
-    "prismjs": "^1.29.0",
-    "shiki": "^0.14.2",
-    "vue": "^3.2.47",
+    "@vueuse/motion": "^2.2.6",
+    "motion": "^10.18.0",
+    "p5": "^1.11.13",
+    "pinia": "^2.3.1",
+    "prismjs": "^1.30.0",
+    "shiki": "^0.14.7",
+    "vue": "^3.5.47",
     "vue-prism-component": "^2.0.0",
     "vue-prism-editor": "^2.0.0-alpha.2"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^4.1.0",
-    "autoprefixer": "^10.4.14",
-    "postcss": "^8.4.21",
-    "tailwindcss": "^3.3.1",
-    "vite": "^4.2.0"
+    "@vitejs/plugin-vue": "^6.1.1",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "vite": "^8.4.2"
   }
 }
